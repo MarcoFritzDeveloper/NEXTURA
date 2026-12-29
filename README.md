@@ -153,20 +153,18 @@ El manual técnico explica dónde se encuentra cada componente, cómo estudiar s
 
 Las versiones del proyecto se distribuirán mediante GitHub Releases.
 
-### [⬇️ ACCEDER A LAS DESCARGAS DE NEXTURA](https://github.com/MarcoFritzDeveloper/NEXTURA/releases)
+## 📥 Descargar NEXTURA
 
-El paquete de distribución incluye:
+[![Descargar NEXTURA](https://img.shields.io/badge/DESCARGAR_NEXTURA-CÓDIGO_FUENTE-2EA44F?style=for-the-badge&logo=github)](https://github.com/MarcoFritzDeveloper/NEXTURA/releases/download/v1.0.0/NEXTURA_Fuentes.zip)
 
-- Código fuente del frontend.
-- Código fuente del backend.
-- Motores de procesamiento Python.
-- Scripts de base de datos MySQL.
-- Plantilla de configuración de variables de entorno.
-- Asistente de instalación.
-- Documentación técnica.
-- Mapa de API.
-- Código de referencia para integraciones.
+**Archivo:** NEXTURA_Fuentes.zip
 
+**Versión:** 1.0.0
+
+**Tamaño:** 3,92 MB
+
+⚠️ Para descargar la aplicación completa, utiliza el botón superior.
+La opción Code → Download ZIP solamente descarga la presentación del repositorio.
 ## ⚙️ Instalación
 
 Requisitos principales:
